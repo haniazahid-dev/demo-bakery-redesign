@@ -1,43 +1,59 @@
-# Sample Corner Bakery — Website Redesign
+# Sample Corner Bakery — Before & After Website Redesign
 
-A before-and-after website redesign project for a fictional bakery, built using HTML and CSS.
+A website redesign project for a fictional bakery, built using HTML5 and CSS3. This project demonstrates how an existing basic website can be transformed into a more polished, modern, and user-friendly experience while maintaining the same brand identity.
 
 ## Live Website
 
-### Before — Original Website
+### Before — Rustic Website
 [View Before Website](https://haniazahid-dev.github.io/demo-bakery-redesign/before.html)
 
-### After — Redesigned Website
-[View After Website](https://haniazahid-dev.github.io/demo-bakery-redesign/)
+### After — Enhanced Website
+[View Enhanced Website](https://haniazahid-dev.github.io/demo-bakery-redesign/)
 
 ## Project Overview
 
-This project demonstrates the redesign of the same fictional bakery website.
+The project presents two versions of the same fictional bakery website:
 
-The original website was improved while keeping its identity, bakery products, and overall business concept consistent.
+- **Before:** A simple rustic design with basic content and layout.
+- **After:** An enhanced rustic design with improved visual hierarchy, richer sections, better navigation, and a more professional user experience.
 
-## Improvements
+Both versions represent the same bakery, products, and business concept.
 
-- Rustic and professional visual design
-- Responsive mobile-friendly layout
-- Improved typography and spacing
-- Better navigation and content structure
+## Key Improvements in the Enhanced Version
+
+- More polished and professional rustic design
+- Improved typography, spacing, and visual hierarchy
+- Enhanced hero section and navigation
+- Attractive bakery product cards
+- Brand story and bakery highlights
+- Clear contact and enquiry sections
+- Before-and-after comparison section
+- Responsive layout for mobile and desktop
 - Improved SEO title and meta description
-- Image alternative text for accessibility
-- Dedicated Before & After comparison section
+- Better image accessibility with descriptive alt text
 
 ## Technologies Used
 
 - HTML5
 - CSS3
-- GitHub
+- Responsive Web Design
+- Git and GitHub
 - GitHub Pages
 
-## Source Code
+## Project Structure
 
-- [Before HTML](before.html)
-- [After HTML](index.html)
+```text
+demo-bakery-redesign/
+│
+├── index.html       # Enhanced AFTER website
+├── before.html      # Original rustic BEFORE website
+└── README.md        # Project documentation
+```
+
+## Project Purpose
+
+The purpose of this project is to demonstrate practical skills in website development, UI redesign, responsive design, and basic SEO optimization through a real-world-style portfolio exercise.
 
 ## Disclaimer
 
-Sample Corner Bakery is a fictional business created for portfolio and redesign practice. It is not a real business, and no real orders are accepted.
+Sample Corner Bakery is a fictional business created for educational and portfolio purposes. It is not a real business, and no real orders are accepted.
