@@ -1,6 +1,3 @@
-# demo-bakery-redesign
-Before-and-after redesign of a fictional bakery website using HTML and CSS.
-
 # Sample Corner Bakery — Website Redesign
 
 A before-and-after website redesign project for a fictional bakery, built using HTML and CSS.
